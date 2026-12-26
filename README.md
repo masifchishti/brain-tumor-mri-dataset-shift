@@ -82,7 +82,7 @@ print(predict_patient(model, ["slice1.png", "slice2.png"], thr))   # slices of O
 Inputs should be axial T1 contrast-enhanced slices. 8-bit PNG/JPG exports lose intensity range compared with the raw data used in the study, so results on such exports can differ.
 
 ## Data
-No images are redistributed here. Get each dataset from its source and follow its terms:
+No dataset files are redistributed here; the figures show a few example slices from the public datasets. Get each dataset from its source and follow its terms:
 Figshare brain tumor dataset (Cheng et al., 2015, doi:10.1371/journal.pone.0140381), Gazi Brains 2020 (Sagiroglu et al., 2025, doi:10.7717/peerj-cs.2920), BraTS-MEN (LaBella et al., 2024, doi:10.1038/s41597-024-03350-9) and UCL pituitary (Pandit et al., 2025, doi:10.1038/s41597-024-04218-8).
 
 ## Cite
