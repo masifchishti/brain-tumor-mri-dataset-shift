@@ -1,0 +1,11 @@
+group,units,n,alpha,empty_set_share,singleton_share,mean_max_softmax,accept_share_at_tau,rejected_share,calibration_accept_r
+tumor-free slices of tumor patients (at least two grid steps from tumor),slices,18307,0.1,0.8436117332168023,0.15638826678319767,0.7744652270153789,,,
+"tumor slices of tumor patients (Setting 1, for comparison)",slices,6942,0.1,0.43964275424949584,0.5603572457505042,0.8906628082460414,,,
+tumor-free slices of tumor patients (at least two grid steps from tumor),slices,18307,0.05,0.5384279237450156,0.44556726935052166,0.7744652270153789,,,
+"tumor slices of tumor patients (Setting 1, for comparison)",slices,6942,0.05,0.22039757994814174,0.7639008931143763,0.8906628082460414,,,
+"tumor-free subjects (Gazi), patient level",patients,12,,,,0.7213616648652917,0.08333333333333333,0.9166666666666666,0.7
+"tumor-free subjects (Gazi), patient level",patients,12,,,,0.7213616648652917,0.16666666666666666,0.8333333333333334,0.8
+"tumor-free subjects (Gazi), patient level",patients,12,,,,0.7213616648652917,0.75,0.25,0.9
+"tumor-free subjects (Gazi), patient level",patients,12,,,,0.7213616648652917,0.9166666666666666,0.08333333333333333,0.95
+"tumor-free subjects (Gazi), patient level",patients,12,0.1,0.6666666666666666,0.3333333333333333,0.7213616648652917,,,
+"tumor-free subjects (Gazi), patient level",patients,12,0.05,0.0,0.0,0.7213616648652917,,,

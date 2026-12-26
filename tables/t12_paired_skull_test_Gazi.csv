@@ -1,0 +1,3 @@
+setting,patients,slices_common,models,acc_with_skull,acc_skull_stripped,difference_stripped_minus_with_skull,lo,hi,p_descriptive
+1,50,320,16,0.83875,0.73,-0.10875,-0.165,-0.05125,0.0009995002498750624
+2,50,997,16,0.85125,0.71375,-0.1375,-0.1975,-0.08125,0.0009995002498750624

@@ -1,0 +1,39 @@
+{
+ "analysis_py_sha256": "953f3b4b7084bd7e93c217d67ab3dc78117e30105f8b25cc0d7337467a7abee5",
+ "bootstrap_resamples": 2000,
+ "external_scoring_record_sha256": "41b8eda0943924c69e7d73d386e3ebb0d710acf8da224847eca1c138df9d79ff",
+ "internal_scoring_record_sha256": "217518043d93da93002490fcfd85a54ac6dba55eb1f5eda9b2ad503421a04fc1",
+ "interpretations": [
+  "Patient accuracy uses the unscaled softmax mean over the patient's slices (T = 1), the same rule as in training. Temperature-scaled probabilities are used for U, calibration and conformal sets.",
+  "d_int(c): each held-out Figshare patient of class c is scored by the runs of its own fold; the correct share over those runs is its value; d_int is the mean over the class-c patients. d_ext(c): the same for the external cohort, over all runs of the family.",
+  "Bootstrap p-value: two-sided, p = (1 + number of resamples with delta at or beyond 0 on the opposite side, doubled and capped at 1) / (B + 1); percentile 95% intervals; Holm over BraTS, Gazi and UCL.",
+  "ECE: 15 equal-width confidence bins on slice level, correctness against the cohort's class; the internal reference uses Figshare test slices of the same class.",
+  "Conformal sets are class-conditional: class k is in the set when 1 - p_k is at most the locked threshold of class k (full set when the class had too few calibration units).",
+  "Slice-versus-patient test: in each resample the cohort's patients are split in half (calibration, test); the slice-level and the patient-level threshold are each made from the calibration half with the locked rule; coverage is judged per test patient on its mean probability; 'met' means coverage of at least 1 - alpha.",
+  "Controls: tumor-free slices at least two grid steps from any tumor slice of the same patient (Setting 2 rows without tumor), plus all slices of the tumor-free Gazi subjects (patient level).",
+  "For the deployment model, the patient prediction in the selective and conformal tables is the argmax of the temperature-scaled mean probability, the quantity that U and the sets are built on.",
+  "Ensemble-entropy baseline is applied per fold (mean of that fold's three seeds), with that fold's locked thresholds; results are averaged over folds."
+ ],
+ "lock_manifest_sha256": "8e85d7750a1b87fc77041b3a11f1d226cb47ecf9b2b1028c58e06a371c2595f0",
+ "minutes": 0.29,
+ "outputs": {
+  "t10_shift_alarm_KS.csv": "2e64b93e8e68b458c49d887f8ea7da9e1a279f5b64a3a94866f3daeeccda55b5",
+  "t11_tumor_free_controls.csv": "18614e7721552b9a8b2bd144b211c73019e9e71fae21dd4632d90511ae2462ea",
+  "t12_paired_skull_test_Gazi.csv": "54817348f25f5b908b4d5e09c0ffdbcbed0c8d105651e776ee560ede77c86103",
+  "t13_oracle_ROI_ablation.csv": "1ad5787c4ac384985591d2de734270678b61b53230d51f446f8d409f39a0122c",
+  "t14_setting2_vs_setting1.csv": "a805450d8973353b6fafdebf6362df38b80aa0aaee0b04d98da7b0c6e9e63800",
+  "t15_predicted_class_shares.csv": "63eee6282416510203888b88dcca9b8670792c118044eb6e7354629c898decbb",
+  "t1_primary_delta_d_setting1.csv": "4f439607c89f5907e6395549a3e0f6e4c566f96d4519d5596bf9d17fced8f92b",
+  "t1b_secondary_delta_d_setting2.csv": "f4522d62bbf17b31c3a942b11f4418c45f1452c8a1154da88b54e4cb6a99de76",
+  "t2_other_architectures.csv": "90b08655400def3e5ffd0b5386f0d40a68fd6f6ac3e904e89c5a21e42e27391a",
+  "t3_per_run_patient_accuracy.csv": "4aceffef4f8d84077467a989ae6a2dc9affc0720589b660c5a0e64a31fa47884",
+  "t4_calibration_before_after_temperature_scaling.csv": "30190155580e2a701170773ccdcb7a22a33924e64feeba3962452ee167fad03d",
+  "t5_selective_prediction_deployment.csv": "537b9c42bb77ec15469fde4e4cf26749367b1c5f57fdab8d8cc593f612b08a2a",
+  "t6_conformal_observed_coverage.csv": "5272ad2055fd518cfe1844194ce7d328fbbd4c79e0baf5503d53f0311909a220",
+  "t7_AUGRC_by_w_deployment.csv": "5fccf735473713102f66a864be884964eed7da5ec48b1c0b17dea3bb916070b7",
+  "t8_baselines_AUGRC.csv": "fdcf9c0ee16f2ce4930570393233ae5362376cf91067e99f6aa13fd78c21721e",
+  "t9_slice_vs_patient_calibration.csv": "f900cf9340a8e3c3880442ed90305e7008b53805545fb71a75f318ec8cdf276d"
+ },
+ "seed": 2026,
+ "slice_vs_patient_resamples": 1000
+}
