@@ -24,7 +24,7 @@ These numbers describe the trained models in this study. They are not a promise 
 | Folder | Content |
 |---|---|
 | `src/btshift/` | Preprocessing, model loading and patient-level prediction (same preprocessing as the study code, checked to give identical arrays) |
-| `app/app.py` | Gradio demo: upload slice(s) of one patient, get probabilities, the reliability decision and the conformal set |
+| `app/app.py` | Gradio demo: upload slice(s) of one patient (image, DICOM, NumPy or PDF), get probabilities, the reliability decision, the conformal set, a Grad-CAM map and a PDF report |
 | `notebooks/` | The study notebooks in order (code only, outputs removed): data preparation, training, lock, external scoring, analysis, figures |
 | `scripts/` | The original study scripts (training, lock, external scoring, analysis, figures). They read data from Kaggle paths; set `SHARED_ROOT` to your copy of the prepared data |
 | `figures/` | Paper figures (`fig1`-`fig6`) and supplementary figures (`figS1`-`figS4`) |
@@ -40,9 +40,28 @@ These numbers describe the trained models in this study. They are not a promise 
 ![Explanation tests](figures/fig5_explanations.png)
 ![Image-level versus patient-level split](figures/fig6_leakage.png)
 
-Supplementary figures `figS1`-`figS4` are in `figures/`; result tables are in `tables/`.
+### Supplementary figures
+![S1 Preprocessing layers](figures/figS1_preprocessing_layers.png)
+![S2 Robustness](figures/figS2_robustness.png)
+![S3 Example slices](figures/figS3_example_slices.png)
+![S4 Grad-CAM examples](figures/figS4_gradcam_examples.png)
+
+Result tables are in `tables/`.
+
+### Demo examples
+Output of the demo for one Figshare calibration patient of each class (all slices of the patient uploaded together). The patient probabilities match the study notebook to two decimals. For the pituitary patient the reliability rule rejects the case because the model is torn between glioma and pituitary. Research use only; these are three examples, not a measure of accuracy.
+
+![Demo: meningioma patient](figures/demo_example_meningioma.png)
+![Demo: glioma patient](figures/demo_example_glioma.png)
+![Demo: pituitary patient](figures/demo_example_pituitary.png)
+
+Images come from the public Figshare brain tumor dataset (Cheng et al., 2015, CC BY 4.0).
 
 ## Run the demo
+Online (Hugging Face Space, research use only): https://huggingface.co/spaces/Maciiii221/brain-tumor-mri-shift-demo . Model files: https://huggingface.co/Maciiii221/brain-tumor-mri-shift-convnext-tiny .
+The demo output was checked against the study notebook on three calibration patients (one per class): the patient probabilities agree to the second decimal of a percent.
+
+Run it yourself:
 ```bash
 git clone https://github.com/Maciiii221/brain-tumor-mri-dataset-shift.git
 cd brain-tumor-mri-dataset-shift
