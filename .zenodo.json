@@ -1,7 +1,7 @@
 {
   "title": "Brain Tumor MRI Classification Under Dataset Shift: code, trained model, figures and result tables",
   "upload_type": "software",
-  "description": "<p>Code, deployment weights (ConvNeXt-Tiny, seed 42), frozen thresholds, figures and result tables for the study on patient-level reliability and selective prediction of brain tumor MRI classifiers under dataset shift. Research use only; not a medical device. No patient images are included. Preregistration: https://doi.org/10.17605/OSF.IO/WSJBA.</p>",
+  "description": "<p>Code, deployment weights (ConvNeXt-Tiny, seed 42), frozen thresholds, figures and result tables for the study on patient-level reliability and selective prediction of brain tumor MRI classifiers under dataset shift. Research use only; not a medical device. No dataset files and no patient identifiers are included; the figures show a few example slices from the public datasets. Preregistration: https://doi.org/10.17605/OSF.IO/WSJBA.</p>",
   "creators": [{"name": "Chishti, M Asif", "affiliation": "Department of Computer Science, University of Engineering and Technology (UET) Lahore, Pakistan", "orcid": "0009-0001-8043-4858"}],
   "license": "mit",
   "access_right": "open",
