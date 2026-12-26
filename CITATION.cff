@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Brain Tumor MRI Classification Under Dataset Shift: code, tables and demo"
+type: software
+authors:
+  - family-names: Chishti
+    given-names: M Asif
+    orcid: "https://orcid.org/0009-0001-8043-4858"
+    affiliation: "Department of Computer Science, University of Engineering and Technology (UET) Lahore, Pakistan"
+license: MIT
+repository-code: "https://github.com/Maciiii221/brain-tumor-mri-dataset-shift"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25656648"
+    description: "Zenodo archive"
+  - type: doi
+    value: "10.17605/OSF.IO/WSJBA"
+    description: "OSF preregistration"

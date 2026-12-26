@@ -1,0 +1,5 @@
+# weights are tracked with Git LFS on GitHub only if you choose to; the recommended home is Zenodo
+__pycache__/
+*.pyc
+.venv/
+*.npz
